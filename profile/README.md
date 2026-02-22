@@ -17,3 +17,21 @@ Flutter for cross-platform mobile application
 EstimaX AI eliminates manual measurement errors, reduces estimation time by up to 70%, and provides structured data outputs for construction cost analysis.
 
 The platform is modular, scalable, and designed for future support of additional symbol classes and custom legend-based self-training models.
+
+```
+Frontend
+   ↓
+Backend (Upload)
+   ↓
+RabbitMQ (job.created)
+   ↓
+AI Service
+   ↓
+RabbitMQ (job.completed)
+   ↓
+Backend (Store result)
+   ↓
+Frontend fetches:
+   - original_image_url
+   - annotated_image_url
+   - detections```
